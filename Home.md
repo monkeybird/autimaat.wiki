@@ -5,7 +5,7 @@ Commandos die gemarkeerd zijn met __*__ zijn beschermd en kunnen uitsluitend uit
 
 Dit document is geschreven voor bot versie **1.13**.
 
-
+----
 **website/youtube titels**
 
 Dit is geen commando wat door een gebruiker uitgevoerd kan worden, maar is een passieve activiteit die de bot automatisch uitvoert.
@@ -20,8 +20,33 @@ Voor links naar youtube videos geld hetzelfde verhaal, maar hier geeft de bot, i
     <gekkehenkie> Dit is het beste plaatje in het universum: https://www.youtube.com/watch?v=dQw4w9WgXcQ
     <bot> De link van gekkehenkie toont: Rick Astley - Never Gonna Give You Up - YouTube (speelduur: 3m33s)
 
+----
 **!help**
 
 Dit commando geeft de gebruiker de link naar deze wiki. Dit is de plek waar alle bot documentation hoort te staan.
 De reden waarom de documentatie niet meer in IRC zelf gepresenteerd wordt, is omdat dit er oor zorgt dat de documentatie op twee plekken apart bijgehouden moet worden. Dit is niet erg praktisch. Daarbij kan de documentatie in deze wiki veel uitgebreider en duidelijker gepresenteerd worden.
 
+
+**!watis `<term>`**
+
+    <term>: De term waarvoor de definitie gevraagd word.
+
+Geeft de definitie van de opgegeven term.
+
+
+**!definities**
+
+Geeft de gebruiker, in een PM venster, een lijst van alle bekende definities.
+
+
+**!weer `<lokatie>`**
+
+    <lokatie>: Naam van de lokatie in kwestie. Dit is een dorp of stad, optioneel gevolgd door een land code. Bijv.: "amsterdam" of "amsterdam,NL"
+
+Toont het huidige weer voor een specifieke lokatie.
+
+**!weerfc `<lokatie>`**
+
+    <lokatie>: Naam van de lokatie in kwestie. Dit is een dorp of stad, optioneel gevolgd door een land code. Bijv.: "amsterdam" of "amsterdam,NL"
+
+Toont een 3-daagse weersvoorspelling voor een specifieke lokatie. Deze informatie wordt naar een PM venster gestuurd, omdat het de chat te onrustig maakt en over kan komen als spam.
