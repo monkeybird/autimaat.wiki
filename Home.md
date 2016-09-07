@@ -23,8 +23,7 @@ Voor links naar youtube videos geld hetzelfde verhaal, maar hier geeft de bot, i
 ----
 **!help**
 
-Dit commando geeft de gebruiker de link naar deze wiki. Dit is de plek waar alle bot documentation hoort te staan.
-De reden waarom de documentatie niet meer in IRC zelf gepresenteerd wordt, is omdat dit er oor zorgt dat de documentatie op twee plekken apart bijgehouden moet worden. Dit is niet erg praktisch. Daarbij kan de documentatie in deze wiki veel uitgebreider en duidelijker gepresenteerd worden.
+Dit commando geeft de gebruiker de link naar deze wiki.
 
 
 **!watis `<term>`**
