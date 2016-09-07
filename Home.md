@@ -1,7 +1,7 @@
 ## Overzicht van ondersteunde commandos
 
 Hier volgt een overzicht van alle ondersteunde bot commandos.
-Commandos die gemarkeerd zijn met __[*]__ zijn beschermd en kunnen uitsluitend uitgevoerd worden door bot beheerders. 
+Commandos die gemarkeerd zijn met __[X]__ zijn beschermd en kunnen uitsluitend uitgevoerd worden door bot beheerders. 
 
 Dit document is geschreven voor bot versie **1.13**.
 
@@ -93,8 +93,8 @@ Geeft aan wanneer een bepaalde gebruiker voor het laatst in het kanaal gezien we
 
 Geef jezelf of iemand anders het aangegeven item.
 
-[*] **!log**<br />
-[*] **!log `<status>`**
+[X] **!log**<br />
+[X] **!log `<status>`**
 
     <status>: [optioneel] Een waarde die aangeeft of logging aan- of uit-geschakeld moet worden: ja/nee, j/n, aan/uit, a/u, 1/0
 
@@ -106,9 +106,9 @@ Schakelt het loggen van inkomende data aan of uit, of geeft de huidige logstatus
 Log bestanden worden niet langer dan 2 weken bewaard. Na deze tijd, worden ze automatisch door de bot verwijderd.
 
 
-[*] **!join `<kanaal>`**
-[*] **!join <kanaal> <wachtwoord>`**
-[*] **!join <kanaal> <wachtwoord> <sleutel>`**
+[X] **!join `<kanaal>`**
+[X] **!join `<kanaal> <wachtwoord>`**
+[X] **!join `<kanaal> <wachtwoord> <sleutel>`**
 
     <kanaal>: Naam van het te betreden kanaal.
     <wachtwoord>: [optioneel] Chanserv wachtwoord voor de bot in dit kanaal.
@@ -117,33 +117,33 @@ Log bestanden worden niet langer dan 2 weken bewaard. Na deze tijd, worden ze au
 Instrueer de bot om het opgegeven kanaal te betreden.
 
 
-[*] **!part `<kanaal>`**
+[X] **!part `<kanaal>`**
 
     <kanaal>: Naam van het te verlaten kanaal.
 
 Instrueer de bot het opgegeven kanaal te verlaten.
 
 
-[*] **!bazen**
+[X] **!bazen**
 
 Geeft een lijst weer met alle bekende bot beheerders. Dit betreft de hostmasks die in de 'whitelist' van de bot vermeld staan.
 
 
-[*] **!baas `<hostmask>`**
+[X] **!baas `<hostmask>`**
 
     <hostmask>: Hostmask van de gebruiker in kwestie.
 
 Geeft een bepaalde gebruiker beheerderstoegang tot de bot. Deze toegang is permanent, of tot de gebruiker expliciet de toegang weer ontzegt wordt d.m.v. **!ontbaas**.
 
 
-[*] **!ontbaas `<hostmask>`**
+[X] **!ontbaas `<hostmask>`**
 
     <hostmask>: Hostmask van de gebruiker in kwestie.
 
 Ontneemt een bepaalde gebruiker beheerderstoegang tot de bot. Deze actie is permanent, of totdat de gebruiker weer expliciet wordt toegevoegd d.m.v. **!baas**.
 
 
-[*] **!herstart**
+[X] **!herstart**
 
 Instrueer de bot zichzelf te herstarten. Deze actie wordt onmiddelijk uitgevoerd. Gedurende de herstart blijft de bot wel online en bruikbaar. Een volledige herstart duurt doorgaans hooguit enkele seconden.
 
