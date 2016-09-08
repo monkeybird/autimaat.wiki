@@ -22,8 +22,8 @@ Schakelt het loggen van inkomende data aan of uit, of geeft de huidige logstatus
 Log bestanden worden niet langer dan 2 weken bewaard. Na deze tijd, worden ze automatisch door de bot verwijderd.
 
 
-[X] **!join `<kanaal>`**
-[X] **!join `<kanaal> <wachtwoord>`**
+[X] **!join `<kanaal>`**<br />
+[X] **!join `<kanaal> <wachtwoord>`**<br />
 [X] **!join `<kanaal> <wachtwoord> <sleutel>`**
 
     <kanaal>: Naam van het te betreden kanaal.
