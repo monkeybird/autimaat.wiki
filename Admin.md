@@ -8,6 +8,14 @@ Dit commando geeft de gebruiker de link naar deze wiki.
 Geeft versie informatie van de bot weer, samen met een link naar de broncode.
 
 
+[X] **!nick `<nickname>`**<br />
+[X] **!nick `<nickname> <nickserv wachtwoord>`**<br />
+
+    <nickname>: De nieuwe naam voor de bot.
+    <nickserv wachtwoord>: [Optioneel] Het Nickserv wachtwoord waarmee de bot zich dient aan te melden voor het gebruik van de nieuwe naam.
+
+Dit command stelt een beheerder in staat om de bot een nieuwe nickname te geven. Deze wijziging word opgeslagen in het bot profiel document en blijft dus van kracht tot de naam weer expliciet gewijzigd wordt.
+
 
 [X] **!log**<br />
 [X] **!log `<status>`**
