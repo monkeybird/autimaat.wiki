@@ -8,6 +8,7 @@
 **!fris `<wie>`**<br />
 **!koffie `<wie>`**<br />
 **!thee `<wie>`**<br />
+**!muts `<wie>`**<br />
 
     <wie>: [optioneel] Naam van de ontvanger.
 
