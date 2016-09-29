@@ -1,7 +1,5 @@
 **!aai `<wie>`**<br />
-**!knuffel `<wie>`**<br />
-**!knuff `<wie>`**<br />
-**!knuf `<wie>`**<br />
+**!knuffel `<wie>` / !knuff `<wie>` / !knuf `<wie>`**<br />
 **!peuk `<wie>`**<br />
 **!bier `<wie>`**<br />
 **!wijn `<wie>`**<br />
