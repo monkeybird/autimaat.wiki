@@ -74,3 +74,10 @@ Instrueer de bot zichzelf te herstarten. Deze actie wordt onmiddelijk uitgevoerd
 De functie van dit commando is om een herstart te forceren, mochten er technische problemen zijn, of men wil de configuratie bestanden opnieuw inladen, nadat deze handmatig door iemand zijn gewijzigd.
 
 Houdt er rekening mee dat, in dit laatste geval, de bot niet automatisch een nieuw kanaal zal bezoeken, mocht dit aan de configuratie toegevoegd zijn. Bij een herstart middels dit commando, neemt de bot de volledige netwerk-status van het oude bot-process over. Inclusief de kanalen waar de bot in zit. De bot zal dus handmatig het nieuwe kanaal ingestuurd moeten worden, d.m.v. het **!join** commando.
+
+[X] **!n00p**<br />
+[X] **!n00p `<kanaal>`**
+
+    <kanaal>: [optioneel] Het kanaal waar de bot operator status heeft.
+
+Instrueer de bot zichzelf operator status te ontnemen. Wanneer dit commando in een ander kanaal of in PM wordt gegeven, moet de naam van het kanaal worden meegegeven. Het kan een paar seconden duren voordat de statuswijziging door de IRC servers is doorgevoerd.
