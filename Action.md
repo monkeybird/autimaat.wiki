@@ -6,7 +6,7 @@
 **!port `<wie>`**<br />
 **!whiskey `<wie>`**<br />
 **!fris `<wie>`**<br />
-**!koffie `<wie>`**<br />
+**!koffie `<wie>` / !kof `<wie>`**<br />
 **!thee `<wie>`**<br />
 **!muts `<wie>`**<br />
 
