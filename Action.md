@@ -9,6 +9,9 @@
 **!koffie `<wie>` / !kof `<wie>`**<br />
 **!thee `<wie>`**<br />
 **!muts `<wie>`**<br />
+**!wafel `<wie>`**<br />
+**!kat `<wie>`**<br />
+**!pindakaas `<wie>`**<br />
 
     <wie>: [optioneel] Naam van de ontvanger.
 
