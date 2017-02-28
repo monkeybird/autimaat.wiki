@@ -27,7 +27,7 @@ Schakelt het loggen van inkomende data aan of uit, of geeft de huidige logstatus
 1. Het maakt het gemakkelijker om programmeer-fouten in de bot op te sporen en te repareren.
 2. Kanaal admins zijn niet 24 uur per dag online, en kunnen daarom belangrijke informatie missen. Als er zich een conflict heeft voorgedaan tussen gebruikers, is het belangrijk dat de admins een accuraat beeld heeft van wat er wel en niet is gezegd. De log bestanden die de bot bijhoudt, kunnen uitsluitend door de admins geraadpleegd worden om zodoende tot een juiste reactie op de situatie te komen.
 
-Log bestanden worden niet langer dan 2 weken bewaard. Na deze tijd, worden ze automatisch door de bot verwijderd.
+Logbestanden worden tot maximaal 16 dagen bewaard. Na deze tijd worden ze automatisch door de bot verwijderd.
 
 
 [X] **!join `<kanaal>`**<br />
