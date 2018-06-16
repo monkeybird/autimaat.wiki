@@ -11,14 +11,14 @@
 **!muts `<wie>`**<br />
 **!wafel `<wie>`**<br />
 **!kat `<wie>`**<br />
-**!pindakaas `<wie>`**<br />
+**!joint `<wie>`**<br />
 
     <wie>: [optioneel] Naam van de ontvanger.
 
 Deze commandos zijn allemaal zogenaamde `action` commandos. Ze geven de bot aan om iets aan iemand te geven.
 Bijvoorbeeld:
 
-    <gekkehenkie> !bier iedereen
+    <vrolijkefluiter> !bier iedereen
     * bot schenkt iedereen een koud biertje.
 
 De meeste van deze commandos hebben meerdere outputs die semi-willekeurig gekozen worden bij het aanroepen van het commando.
